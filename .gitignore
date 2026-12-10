@@ -1,0 +1,8 @@
+# film, models and results stay on this Mac (big, and the film is not ours to share)
+clips/
+models/
+output/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

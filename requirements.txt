@@ -1,0 +1,10 @@
+ultralytics==8.4.231
+torch==2.15.0
+opencv-python==5.1.0.95
+numpy==2.5.5
+scikit-learn==1.10.0
+supervision==0.33.1
+matplotlib==3.11.2
+pillow==13.0.0
+imageio-ffmpeg==0.8.2
+lap==0.5.14
